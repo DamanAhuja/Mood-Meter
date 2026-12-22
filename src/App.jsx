@@ -16,7 +16,7 @@ export default function App() {
 
   return (
     <main>
-      <h1>How are you, right now?</h1>
+      <h1>How are you, right now? (v2)</h1>
       <div className="moods">
         {MOODS.map((m) => (
           <button key={m.id} onClick={() => add(m)} style={{ '--c': m.color }}>
